@@ -38,4 +38,4 @@ Once the server is running, open your browser and navigate to `http://localhost:
 Contributions are welcome! Please open an issue or submit a pull request for any improvements or features.
 
 ## License
-This project is licensed under the vinay dewivedi
+This project is licensed under the abhi
